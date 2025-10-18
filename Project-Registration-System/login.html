@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - الإدارة</title>
+    <link rel="stylesheet" href="style.css">
+    <style id="custom-style"></style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-with-back">
+            <h1>🔒 تسجيل الدخول إلى لوحة الإدارة</h1>
+            <a href="index.html" class="button secondary back-btn">🏠 العودة للرئيسية</a>
+        </div>
+
+        <p>يرجى إدخال كلمة المرور الخاصة بالإدارة للمتابعة.</p>
+
+        <form id="admin-login-form">
+            <label for="admin-password">كلمة المرور:</label>
+            <input type="password" id="admin-password" placeholder="أدخل كلمة المرور" required>
+            
+            <p id="error-message" class="limit-message" style="display:none; color: #e74c3c; margin-top: 10px;">❌ كلمة المرور غير صحيحة. يرجى المحاولة مرة أخرى.</p>
+
+            <button type="submit" class="button primary" style="margin-top: 20px;">➡️ تسجيل الدخول</button>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
